@@ -1,0 +1,30 @@
+name: Extract ZIP
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  unzip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Extract zip
+        run: |
+          ZIP=$(ls HOPE_Blocky_Remotion_Project*.zip | head -n1)
+          mkdir /tmp/x
+          unzip -q "$ZIP" -d /tmp/x
+          TOP=$(find /tmp/x -mindepth 1 -maxdepth 1 -type d | head -n1)
+          rsync -a --exclude='.github' "$TOP"/ ./
+          rm "$ZIP"
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Extract project from zip"
+          git push
