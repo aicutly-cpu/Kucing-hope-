@@ -1,0 +1,163 @@
+# HOPE — Render Video (manual)
+# Taruh di .github/workflows/render-manual.yml lalu Actions -> "Render Video (manual)" -> Run workflow.
+# Frame dibagi per job, dirender tanpa audio, digabung, lalu public/audio/hope_mix.wav ditempel.
+name: Render Video (manual)
+
+on:
+  workflow_dispatch:
+    inputs:
+      total_frames:
+        description: 'Total frame (3230 = video penuh 107,67 dtk; 900 = uji 30 dtk pertama)'
+        required: false
+        default: '3230'
+        type: string
+      chunk_size:
+        description: 'Frame per job (makin kecil = makin banyak job paralel)'
+        required: false
+        default: '170'
+        type: string
+      props:
+        description: 'Berkas props (final_720 = 720x1280, final = 1080x1920)'
+        required: false
+        default: 'final_720.json'
+        type: choice
+        options: [final_720.json, final.json]
+      scale:
+        description: 'Skala resolusi (di 720x1280: 0.5 = 360x640, 0.75 = 540x960, 1 = penuh)'
+        required: false
+        default: '0.5'
+        type: string
+      concurrency:
+        description: 'Tab Chrome per job'
+        required: false
+        default: '1'
+        type: string
+      gl:
+        description: 'Backend WebGL Chrome headless'
+        required: false
+        default: 'swangle'
+        type: choice
+        options: [swangle, angle, swiftshader]
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    name: Susun pembagian frame
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    outputs:
+      matrix: ${{ steps.m.outputs.matrix }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --no-audit --no-fund
+      - name: Bangun ulang dan validasi shot HOPE
+        run: npx tsx scripts/hope/gen.ts && npx tsx scripts/hope/check.ts
+      - uses: actions/upload-artifact@v4
+        with:
+          name: props
+          path: |
+            projects/hope/*.json
+            package-lock.json
+          retention-days: 3
+      - id: m
+        env:
+          TOTAL: ${{ inputs.total_frames }}
+          CHUNK: ${{ inputs.chunk_size }}
+        run: |
+          N=$(( (TOTAL + CHUNK - 1) / CHUNK ))
+          ITEMS=""
+          for i in $(seq 0 $((N-1))); do
+            S=$((i*CHUNK))
+            E=$((S+CHUNK-1))
+            if [ $E -ge $((TOTAL-1)) ]; then E=$((TOTAL-1)); fi
+            ITEMS="$ITEMS{\"index\":\"$(printf %03d $i)\",\"range\":\"$S-$E\"},"
+          done
+          echo "matrix={\"include\":[${ITEMS%,}]}" >> "$GITHUB_OUTPUT"
+          echo "Jumlah job: $N"
+
+  render:
+    name: Render ${{ matrix.range }}
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    strategy:
+      fail-fast: false
+      matrix: ${{ fromJson(needs.plan.outputs.matrix) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v4
+        with:
+          name: props
+          path: .
+      - name: Install dependencies
+        run: |
+          if [ -f package-lock.json ]; then npm ci --no-audit --no-fund; else npm install --no-audit --no-fund; fi
+      - name: Library sistem untuk Chrome headless
+        run: |
+          sudo apt-get update -y
+          for p in libnss3 libdbus-1-3 libatk1.0-0 libatk-bridge2.0-0 libgbm1 libxrandr2 libxkbcommon0 libxfixes3 libxcomposite1 libxdamage1 libpango-1.0-0 libcairo2 libcups2 libasound2t64 libasound2 fonts-dejavu-core; do
+            sudo apt-get install -y --no-install-recommends "$p" || true
+          done
+      - run: npx remotion browser ensure
+      - name: Render bagian video (tanpa audio)
+        env:
+          RANGE: ${{ matrix.range }}
+          PROPS: ${{ inputs.props }}
+          SCALE: ${{ inputs.scale }}
+          CONC: ${{ inputs.concurrency }}
+          GL: ${{ inputs.gl }}
+        run: |
+          mkdir -p out
+          npx remotion render src/index.ts Final \
+            --props="projects/hope/$PROPS" \
+            --concurrency="$CONC" \
+            --gl="$GL" \
+            --timeout=300000 \
+            --scale="$SCALE" \
+            --codec=h264 --crf=18 --pixel-format=yuv420p \
+            --muted \
+            --frames="$RANGE" \
+            --output=out/chunk.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.index }}
+          path: out/chunk.mp4
+          retention-days: 3
+
+  merge:
+    name: Gabung video
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          path: chunks
+      - name: Gabung dan tempel audio
+        run: |
+          for d in $(ls -d chunks/chunk-* | sort); do
+            echo "file '$PWD/$d/chunk.mp4'"
+          done > list.txt
+          cat list.txt
+          ffmpeg -y -v error -f concat -safe 0 -i list.txt -c copy video_only.mp4
+          mkdir -p out
+          ffmpeg -y -v error -i video_only.mp4 -i public/audio/hope_mix.wav \
+            -map 0:v:0 -map 1:a:0 -c:v copy -c:a aac -b:a 192k -shortest \
+            -movflags +faststart out/hope.mp4
+          ffprobe -v error -show_entries stream=codec_name,width,height,nb_frames:format=duration -of default=nw=1 out/hope.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: hope-video
+          path: out/hope.mp4
+          retention-days: 7
