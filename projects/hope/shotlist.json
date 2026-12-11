@@ -1,0 +1,392 @@
+[
+ {
+  "n": 1,
+  "id": "S01_jalan_hujan",
+  "start": 0,
+  "end": 38,
+  "t0": 0,
+  "t1": 1.27,
+  "set": "waterStreet",
+  "look": "RAIN_STREET"
+ },
+ {
+  "n": 2,
+  "id": "S02_kakek_berjalan",
+  "start": 38,
+  "end": 110,
+  "t0": 1.27,
+  "t1": 3.67,
+  "set": "waterStreet",
+  "look": "RAIN_STREET"
+ },
+ {
+  "n": 3,
+  "id": "S03_menemukan_kucing",
+  "start": 110,
+  "end": 180,
+  "t0": 3.67,
+  "t1": 6,
+  "set": "waterStreet",
+  "look": "RAIN_STREET"
+ },
+ {
+  "n": 4,
+  "id": "S04_iba_mengangkat",
+  "start": 180,
+  "end": 238,
+  "t0": 6,
+  "t1": 7.93,
+  "set": "waterStreet",
+  "look": "RAIN_STREET"
+ },
+ {
+  "n": 5,
+  "id": "S05_pulang",
+  "start": 238,
+  "end": 345,
+  "t0": 7.93,
+  "t1": 11.5,
+  "set": "waterStreet",
+  "look": "RAIN_STREET"
+ },
+ {
+  "n": 6,
+  "id": "S06_sendirian_foto",
+  "start": 345,
+  "end": 461,
+  "t0": 11.5,
+  "t1": 15.37,
+  "set": "hopeHouse",
+  "look": "HOME_WARM"
+ },
+ {
+  "n": 7,
+  "id": "S07_mengeringkan",
+  "start": 461,
+  "end": 532,
+  "t0": 15.37,
+  "t1": 17.73,
+  "set": "hopeHouse",
+  "look": "HOME_WARM"
+ },
+ {
+  "n": 8,
+  "id": "S08_dua_sahabat",
+  "start": 532,
+  "end": 620,
+  "t0": 17.73,
+  "t1": 20.67,
+  "set": "hopeHouse",
+  "look": "HOME_WARM"
+ },
+ {
+  "n": 9,
+  "id": "S09_insert_kalung",
+  "start": 620,
+  "end": 687,
+  "t0": 20.67,
+  "t1": 22.9,
+  "set": "hopeHouse",
+  "look": "HOME_WARM"
+ },
+ {
+  "n": 10,
+  "id": "S10_tag_hope",
+  "start": 687,
+  "end": 756,
+  "t0": 22.9,
+  "t1": 25.2,
+  "set": "hopeHouse",
+  "look": "HOME_WARM"
+ },
+ {
+  "n": 11,
+  "id": "S11_memanggil_hope",
+  "start": 756,
+  "end": 850,
+  "t0": 25.2,
+  "t1": 28.33,
+  "set": "hopeHouse",
+  "look": "HOME_WARM"
+ },
+ {
+  "n": 12,
+  "id": "S12_menjelajah",
+  "start": 850,
+  "end": 964,
+  "t0": 28.33,
+  "t1": 32.13,
+  "set": "hopeHouse",
+  "look": "HOME_WARM"
+ },
+ {
+  "n": 13,
+  "id": "S13_bersembunyi",
+  "start": 964,
+  "end": 1034,
+  "t0": 32.13,
+  "t1": 34.47,
+  "set": "hopeHouse",
+  "look": "HOME_WARM"
+ },
+ {
+  "n": 14,
+  "id": "S14_muncul_bawah_meja",
+  "start": 1034,
+  "end": 1099,
+  "t0": 34.47,
+  "t1": 36.63,
+  "set": "hopeHouse",
+  "look": "HOME_WARM"
+ },
+ {
+  "n": 15,
+  "id": "S15_kakek_menoleh",
+  "start": 1099,
+  "end": 1172,
+  "t0": 36.63,
+  "t1": 39.07,
+  "set": "hopeHouse",
+  "look": "HOME_WARM"
+ },
+ {
+  "n": 16,
+  "id": "S16_menggaruk_pintu",
+  "start": 1172,
+  "end": 1242,
+  "t0": 39.07,
+  "t1": 41.4,
+  "set": "hopeHouse",
+  "look": "HOME_WARM"
+ },
+ {
+  "n": 17,
+  "id": "S17_insert_cakar",
+  "start": 1242,
+  "end": 1332,
+  "t0": 41.4,
+  "t1": 44.4,
+  "set": "hopeHouse",
+  "look": "HOME_WARM"
+ },
+ {
+  "n": 18,
+  "id": "S18_berjam_jam",
+  "start": 1332,
+  "end": 1441,
+  "t0": 44.4,
+  "t1": 48.03,
+  "set": "hopeHouse",
+  "look": "HOME_DUSK"
+ },
+ {
+  "n": 19,
+  "id": "S19_pintu_dibuka",
+  "start": 1441,
+  "end": 1531,
+  "t0": 48.03,
+  "t1": 51.03,
+  "set": "hopeHouse",
+  "look": "HOME_DUSK"
+ },
+ {
+  "n": 20,
+  "id": "S20_kamar_lemari",
+  "start": 1531,
+  "end": 1602,
+  "t0": 51.03,
+  "t1": 53.4,
+  "set": "hopeHouse",
+  "look": "HOME_DUSK"
+ },
+ {
+  "n": 21,
+  "id": "S21_di_bawah_lantai",
+  "start": 1602,
+  "end": 1701,
+  "t0": 53.4,
+  "t1": 56.7,
+  "set": "hopeHouse",
+  "look": "HOME_DUSK"
+ },
+ {
+  "n": 22,
+  "id": "S22_rumah_malam",
+  "start": 1701,
+  "end": 1750,
+  "t0": 56.7,
+  "t1": 58.33,
+  "set": "waterStreet",
+  "look": "NIGHT_STREET"
+ },
+ {
+  "n": 23,
+  "id": "S23_pencuri_masuk",
+  "start": 1750,
+  "end": 1820,
+  "t0": 58.33,
+  "t1": 60.67,
+  "set": "hopeHouse",
+  "look": "HOME_NIGHT"
+ },
+ {
+  "n": 24,
+  "id": "S24_langsung_menuju",
+  "start": 1820,
+  "end": 1884,
+  "t0": 60.67,
+  "t1": 62.8,
+  "set": "hopeHouse",
+  "look": "HOME_NIGHT"
+ },
+ {
+  "n": 25,
+  "id": "S25_pintu_bergores",
+  "start": 1884,
+  "end": 1960,
+  "t0": 62.8,
+  "t1": 65.33,
+  "set": "hopeHouse",
+  "look": "HOME_NIGHT"
+ },
+ {
+  "n": 26,
+  "id": "S26_mencongkel_papan",
+  "start": 1960,
+  "end": 2029,
+  "t0": 65.33,
+  "t1": 67.63,
+  "set": "hopeHouse",
+  "look": "HOME_NIGHT"
+ },
+ {
+  "n": 27,
+  "id": "S27_kotak_uang",
+  "start": 2029,
+  "end": 2102,
+  "t0": 67.63,
+  "t1": 70.07,
+  "set": "hopeHouse",
+  "look": "HOME_NIGHT"
+ },
+ {
+  "n": 28,
+  "id": "S28_menoleh_ke_hope",
+  "start": 2102,
+  "end": 2175,
+  "t0": 70.07,
+  "t1": 72.5,
+  "set": "hopeHouse",
+  "look": "HOME_NIGHT"
+ },
+ {
+  "n": 29,
+  "id": "S29_mengelus_akrab",
+  "start": 2175,
+  "end": 2302,
+  "t0": 72.5,
+  "t1": 76.73,
+  "set": "hopeHouse",
+  "look": "HOME_NIGHT"
+ },
+ {
+  "n": 30,
+  "id": "S30_melepas_kalung",
+  "start": 2302,
+  "end": 2418,
+  "t0": 76.73,
+  "t1": 80.6,
+  "set": "hopeHouse",
+  "look": "HOME_NIGHT"
+ },
+ {
+  "n": 31,
+  "id": "S31_kamera_terungkap",
+  "start": 2418,
+  "end": 2497,
+  "t0": 80.6,
+  "t1": 83.23,
+  "set": "hopeHouse",
+  "look": "HOME_NIGHT"
+ },
+ {
+  "n": 32,
+  "id": "S32_lensa_led",
+  "start": 2497,
+  "end": 2554,
+  "t0": 83.23,
+  "t1": 85.13,
+  "set": "hopeHouse",
+  "look": "HOME_NIGHT"
+ },
+ {
+  "n": 33,
+  "id": "S33_whip_berdampingan",
+  "start": 2554,
+  "end": 2607,
+  "t0": 85.13,
+  "t1": 86.9,
+  "set": "hopeHouse",
+  "look": "HOME_NIGHT"
+ },
+ {
+  "n": 34,
+  "id": "S34_hope_digendong",
+  "start": 2607,
+  "end": 2697,
+  "t0": 86.9,
+  "t1": 89.9,
+  "set": "hopeHouse",
+  "look": "HOME_NIGHT"
+ },
+ {
+  "n": 35,
+  "id": "S35_rekaman_kalung",
+  "start": 2697,
+  "end": 2812,
+  "t0": 89.9,
+  "t1": 93.73,
+  "set": "hopeHouse",
+  "look": "HOME_WARM"
+ },
+ {
+  "n": 36,
+  "id": "S36_siluet_petir",
+  "start": 2812,
+  "end": 2918,
+  "t0": 93.73,
+  "t1": 97.27,
+  "set": "hopeHouse",
+  "look": "HOME_NIGHT"
+ },
+ {
+  "n": 37,
+  "id": "S37_kakek_tidur",
+  "start": 2918,
+  "end": 3043,
+  "t0": 97.27,
+  "t1": 101.43,
+  "set": "hopeHouse",
+  "look": "HOME_NIGHT"
+ },
+ {
+  "n": 38,
+  "id": "S38_mundur_ke_pintu",
+  "start": 3043,
+  "end": 3135,
+  "t0": 101.43,
+  "t1": 104.5,
+  "set": "hopeHouse",
+  "look": "HOME_NIGHT"
+ },
+ {
+  "n": 39,
+  "id": "S39_hope_di_ambang",
+  "start": 3135,
+  "end": 3230,
+  "t0": 104.5,
+  "t1": 107.67,
+  "set": "hopeHouse",
+  "look": "HOME_NIGHT"
+ }
+]

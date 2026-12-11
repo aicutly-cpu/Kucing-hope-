@@ -1,0 +1,352 @@
+[
+ {
+  "t": 0.0,
+  "sound": "rain (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 11.5,
+  "sound": "rain behind window (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 0.05,
+  "sound": "thunder (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 1.47,
+  "sound": "wet footstep (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 1.89,
+  "sound": "wet footstep (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 2.31,
+  "sound": "wet footstep (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 2.73,
+  "sound": "wet footstep (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 3.15,
+  "sound": "wet footstep (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 3.57,
+  "sound": "wet footstep (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 11.3,
+  "sound": "transition",
+  "gain_db": -10
+ },
+ {
+  "t": 39.07,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 39.26,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 39.45,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 39.64,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 39.83,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 40.02,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 40.47,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 40.66,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 40.85,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 41.04,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 41.23,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 41.42,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 41.87,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 42.06,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 42.25,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 42.44,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 42.63,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 42.82,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 43.27,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 43.46,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 43.65,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 43.84,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 44.03,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 44.48,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 44.67,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 44.86,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 45.05,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 45.24,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 45.43,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 45.88,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 46.07,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 46.26,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 46.45,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 46.64,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 46.83,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 47.28,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 47.47,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 47.66,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 47.85,
+  "sound": "scratch (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 44.4,
+  "sound": "clock_tick",
+  "gain_db": -8
+ },
+ {
+  "t": 48.28,
+  "sound": "door creak (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 53.2,
+  "sound": "riser_fear",
+  "gain_db": -9
+ },
+ {
+  "t": 58.43,
+  "sound": "front door creak (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 60.82,
+  "sound": "footstep (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 61.22,
+  "sound": "footstep (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 61.62,
+  "sound": "footstep (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 62.02,
+  "sound": "footstep (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 62.42,
+  "sound": "footstep (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 66.73,
+  "sound": "floorboard creak (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 68.43,
+  "sound": "money",
+  "gain_db": -4
+ },
+ {
+  "t": 72.8,
+  "sound": "purr (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 78.47,
+  "sound": "click (buckle)",
+  "gain_db": -2
+ },
+ {
+  "t": 81.26,
+  "sound": "camera_shutter",
+  "gain_db": -2
+ },
+ {
+  "t": 82.83,
+  "sound": "riser_burst",
+  "gain_db": -8
+ },
+ {
+  "t": 85.03,
+  "sound": "whoosh_air",
+  "gain_db": -4
+ },
+ {
+  "t": 89.9,
+  "sound": "click (REC)",
+  "gain_db": -4
+ },
+ {
+  "t": 94.53,
+  "sound": "thunder (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 96.33,
+  "sound": "thunder (synth)",
+  "gain_db": 0
+ },
+ {
+  "t": 97.07,
+  "sound": "transition",
+  "gain_db": -10
+ },
+ {
+  "t": 105.76,
+  "sound": "riser (ending)",
+  "gain_db": -8
+ }
+]

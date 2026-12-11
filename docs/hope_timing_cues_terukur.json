@@ -1,0 +1,144 @@
+{
+  "method": "Batas kalimat dari deteksi jeda nyata (ffmpeg silencedetect, -38 dB, >=0.25 s) pada hope_voiceover_master_48k_mono.wav. Bukan word alignment; waktu per kata belum ada.",
+  "audio_duration_s": 107.651,
+  "speech_end_s": 107.42,
+  "composition_frames_30fps": 3230,
+  "cues": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 5.95,
+      "start_frame_30fps": 0,
+      "end_frame_30fps": 178,
+      "text": "Di tengah hujan deras, seorang kakek menemukan seekor anak kucing kecil yang tergeletak sendirian di jalan."
+    },
+    {
+      "id": 2,
+      "start": 6.48,
+      "end": 10.93,
+      "start_frame_30fps": 194,
+      "end_frame_30fps": 328,
+      "text": "Merasa kasihan, dia pun membawanya pulang dan memutuskan untuk merawatnya."
+    },
+    {
+      "id": 3,
+      "start": 11.5,
+      "end": 20.09,
+      "start_frame_30fps": 345,
+      "end_frame_30fps": 603,
+      "text": "Kakek itu sebenarnya hidup sendirian sejak istrinya meninggal. Kehadiran kucing kecil ini akhirnya membuat rumahnya tidak lagi terasa begitu sepi."
+    },
+    {
+      "id": 4,
+      "start": 20.67,
+      "end": 27.61,
+      "start_frame_30fps": 620,
+      "end_frame_30fps": 828,
+      "text": "Di leher kucing itu sudah terdapat sebuah kalung bertuliskan HOPE. Sang kakek pun memanggilnya dengan nama tersebut."
+    },
+    {
+      "id": 5,
+      "start": 28.32,
+      "end": 38.47,
+      "start_frame_30fps": 850,
+      "end_frame_30fps": 1154,
+      "text": "Sejak saat itu, Hope mulai menjelajahi rumah barunya. Dia sering bersembunyi di balik furnitur, tetapi ada satu kebiasaan aneh yang membuat sang kakek penasaran."
+    },
+    {
+      "id": 6,
+      "start": 39.06,
+      "end": 43.98,
+      "start_frame_30fps": 1172,
+      "end_frame_30fps": 1319,
+      "text": "Hope selalu menggaruk-garuk pintu sebuah kamar yang di dalamnya terdapat lemari pakaian."
+    },
+    {
+      "id": 7,
+      "start": 44.41,
+      "end": 47.43,
+      "start_frame_30fps": 1332,
+      "end_frame_30fps": 1423,
+      "text": "Bahkan, dia bisa melakukannya selama berjam-jam."
+    },
+    {
+      "id": 8,
+      "start": 48.03,
+      "end": 56.01,
+      "start_frame_30fps": 1441,
+      "end_frame_30fps": 1680,
+      "text": "Akhirnya, sang kakek membiarkannya masuk. Tanpa disadarinya, kamar itu menyimpan sesuatu yang sangat berharga di bawah lantainya."
+    },
+    {
+      "id": 9,
+      "start": 56.69,
+      "end": 60.15,
+      "start_frame_30fps": 1701,
+      "end_frame_30fps": 1804,
+      "text": "Malam harinya, seorang pencuri bertopeng masuk ke rumah tersebut."
+    },
+    {
+      "id": 10,
+      "start": 60.65,
+      "end": 64.89,
+      "start_frame_30fps": 1820,
+      "end_frame_30fps": 1947,
+      "text": "Anehnya, dia langsung menuju kamar yang selama ini sering digaruk Hope."
+    },
+    {
+      "id": 11,
+      "start": 65.33,
+      "end": 69.58,
+      "start_frame_30fps": 1960,
+      "end_frame_30fps": 2087,
+      "text": "Dia membuka papan lantai dan menemukan sebuah kotak berisi tumpukan uang."
+    },
+    {
+      "id": 12,
+      "start": 70.08,
+      "end": 76.24,
+      "start_frame_30fps": 2102,
+      "end_frame_30fps": 2287,
+      "text": "Namun, kejutan sebenarnya terjadi ketika pencuri itu menghampiri Hope dan mengelus kepalanya dengan akrab."
+    },
+    {
+      "id": 13,
+      "start": 76.74,
+      "end": 80.03,
+      "start_frame_30fps": 2302,
+      "end_frame_30fps": 2401,
+      "text": "Dia kemudian melepaskan kalung tebal dari leher kucing tersebut."
+    },
+    {
+      "id": 14,
+      "start": 80.59,
+      "end": 84.55,
+      "start_frame_30fps": 2418,
+      "end_frame_30fps": 2536,
+      "text": "Ternyata, di balik kalung itu tersembunyi sebuah kamera kecil."
+    },
+    {
+      "id": 15,
+      "start": 85.14,
+      "end": 96.7,
+      "start_frame_30fps": 2554,
+      "end_frame_30fps": 2901,
+      "text": "Kini semuanya terungkap. Hope ternyata adalah milik pencuri tersebut. Selama ini, kamera tersembunyi itu digunakan untuk mengawasi rumah sang kakek dan menemukan lokasi uang simpanannya."
+    },
+    {
+      "id": 16,
+      "start": 97.27,
+      "end": 100.97,
+      "start_frame_30fps": 2918,
+      "end_frame_30fps": 3029,
+      "text": "Sang kakek mengira dirinya telah menyelamatkan seekor kucing terlantar."
+    },
+    {
+      "id": 17,
+      "start": 101.42,
+      "end": 107.42,
+      "start_frame_30fps": 3043,
+      "end_frame_30fps": 3223,
+      "text": "Padahal, tanpa disadarinya, dia justru membawa pulang kaki tangan pencuri ke rumahnya sendiri."
+    }
+  ]
+}

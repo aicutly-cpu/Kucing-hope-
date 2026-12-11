@@ -1,0 +1,35 @@
+{
+  "name": "hope-blocky-remotion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HOPE \u2014 Kucing Kecil yang Membawa Rahasia: video Shorts 9:16 blocky 3D (Three.js + Remotion), dirender di GitHub Actions.",
+  "scripts": {
+    "gen": "tsx scripts/hope/gen.ts",
+    "mix": "python3 scripts/hope/mix_hope.py",
+    "words": "python3 scripts/hope/estimate_words.py public/audio/hope_voiceover_master.wav projects/hope/script.txt projects/hope/words.json",
+    "typecheck": "tsc --noEmit",
+    "studio": "remotion studio src/index.ts --props=projects/hope/final.json",
+    "storyboard": "remotion render src/index.ts Final out/storyboard --props=projects/hope/storyboard.json --sequence --image-format=jpeg --gl=angle --concurrency=1 --timeout=240000",
+    "render:preview": "remotion render src/index.ts Final out/hope_preview.mp4 --props=projects/hope/final.json --frames=0-899 --gl=angle --codec=h264 --crf=18 --timeout=240000",
+    "render:full": "remotion render src/index.ts Final out/hope_final.mp4 --props=projects/hope/final.json --gl=angle --codec=h264 --crf=18 --timeout=240000",
+    "render:720": "remotion render src/index.ts Final out/hope_final_720.mp4 --props=projects/hope/final_720.json --gl=angle --codec=h264 --crf=18 --timeout=240000"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.545",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.545",
+    "three": "0.187.0",
+    "tsx": "^4.23.15",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/three": "0.187.0",
+    "typescript": "5.9.3",
+    "@types/node": "22.15.30"
+  },
+  "allowScripts": {
+    "esbuild@0.28.1": true
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "package": "HOPE_Remotion_Voiceover_Package",
+  "source_file": "AUD-20261211-WA0000.mp3",
+  "source_label": "original_elevenlabs.mp3 (copied exactly from the uploaded MP3; origin not independently verifiable)",
+  "duration_seconds": 107.651,
+  "duration_timecode": "01:47.651",
+  "source_audio": {
+    "format": "MP3",
+    "sample_rate_hz": 44100,
+    "channels": 1,
+    "sample_width_bits": 16,
+    "bitrate_target": "as supplied"
+  },
+  "master_audio": {
+    "format": "MP3",
+    "bitrate": "192 kbps",
+    "sample_rate_hz": 48000,
+    "channels": 1,
+    "peak_target_dbfs": -1.0,
+    "processing": "Peak-normalized for headroom; no noise reduction, compression, EQ, or denoising applied."
+  },
+  "wav_audio": {
+    "format": "WAV PCM",
+    "sample_rate_hz": 48000,
+    "channels": 1,
+    "bit_depth": 16
+  },
+  "timing_cues": {
+    "count": 17,
+    "method": "Estimated from sentence word counts and distributed across full audio duration. Not forced-aligned to spoken words; verify/adjust in the edit."
+  },
+  "remotion": {
+    "recommended_fps": "Use the composition's existing FPS; audio is not frame-rate dependent.",
+    "audio_start_frame": 0,
+    "audio_volume": 1.0,
+    "asset_location": "public/audio/hope_voiceover_master.mp3"
+  }
+}
